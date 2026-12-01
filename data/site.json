@@ -1,0 +1,120 @@
+{
+  "name": "Bali Spiritual Journey",
+  "phone": "+62-821-4430-1756",
+  "phoneHref": "tel:+6282144301756",
+  "email": "info@balispiritualjourney.com",
+  "address": "Jl. Taman Sekar VI B No.B1, Padangsambian, Kec. Denpasar Barat, Kota Denpasar, Bali 80117",
+  "map": "https://maps.google.com/maps?q=Bali%20Spiritual%20Journey%20by%20Mirah%20Delima%20Institute&t=m&z=16&output=embed&iwloc=near",
+  "facebook": "https://www.facebook.com/individualbalivilla",
+  "logo": "/images/logo.png",
+  "hero": {
+    "src": "/images/sebatu-hero-1920.webp",
+    "srcSet": "/images/sebatu-hero-960.webp 960w, /images/sebatu-hero-1920.webp 1920w",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Water purification ritual at Sebatu"
+  },
+  "introImages": [
+    {
+      "src": "/images/tirta-empul-75481a6-1280.webp",
+      "srcSet": "/images/tirta-empul-75481a6-640.webp 640w, /images/tirta-empul-75481a6-1280.webp 1280w",
+      "width": 1280,
+      "height": 720,
+      "alt": "Water purification at Tirta Empul",
+      "originalUrl": "https://balispiritualjourney.com/wp-content/uploads/2023/07/Tirta-Empul.jpeg"
+    },
+    {
+      "src": "/images/cover-6498707-1280.webp",
+      "srcSet": "/images/cover-6498707-640.webp 640w, /images/cover-6498707-1280.webp 1280w",
+      "width": 1280,
+      "height": 720,
+      "alt": "Taman Beji Griya waterfall",
+      "originalUrl": "https://balispiritualjourney.com/wp-content/uploads/2024/12/Cover.jpg"
+    },
+    {
+      "src": "/images/water-purification-and-blessing-in-bali-13-8da4ab4-1280.webp",
+      "srcSet": "/images/water-purification-and-blessing-in-bali-13-8da4ab4-640.webp 640w, /images/water-purification-and-blessing-in-bali-13-8da4ab4-1280.webp 1280w",
+      "width": 1080,
+      "height": 1080,
+      "alt": "Balinese high-priest blessing",
+      "originalUrl": "https://balispiritualjourney.com/wp-content/uploads/2023/07/water-purification-and-blessing-in-bali_13.jpeg"
+    },
+    {
+      "src": "/images/village-experience-tour-bale-tokek-villa-01-c7a50e4-1280.webp",
+      "srcSet": "/images/village-experience-tour-bale-tokek-villa-01-c7a50e4-640.webp 640w, /images/village-experience-tour-bale-tokek-villa-01-c7a50e4-1280.webp 1280w",
+      "width": 900,
+      "height": 675,
+      "alt": "Traditional Bali village experience",
+      "originalUrl": "https://balispiritualjourney.com/wp-content/uploads/2019/05/village-experience-tour-bale-tokek-villa_01.jpg"
+    }
+  ],
+  "team": [
+    {
+      "name": "I Kadek Adnyana",
+      "role": "General Manager",
+      "image": {
+        "src": "/images/kadek-managing-director-dbae78a-1280.webp",
+        "srcSet": "/images/kadek-managing-director-dbae78a-640.webp 640w, /images/kadek-managing-director-dbae78a-1280.webp 1280w",
+        "width": 700,
+        "height": 700,
+        "alt": "I Kadek Adnyana",
+        "originalUrl": "https://balispiritualjourney.com/wp-content/uploads/2024/12/kadek-managing-director.jpg"
+      }
+    },
+    {
+      "name": "Komang Suardini",
+      "role": "Accounting Manager",
+      "image": {
+        "src": "/images/buk-mang-akunting-manager-b714227-1280.webp",
+        "srcSet": "/images/buk-mang-akunting-manager-b714227-640.webp 640w, /images/buk-mang-akunting-manager-b714227-1280.webp 1280w",
+        "width": 700,
+        "height": 700,
+        "alt": "Komang Suardini",
+        "originalUrl": "https://balispiritualjourney.com/wp-content/uploads/2024/12/buk-mang-akunting-manager.jpg"
+      }
+    },
+    {
+      "name": "Indah Wahyuni",
+      "role": "Digital Marketer",
+      "image": {
+        "src": "/images/indah-wahyuni-7dfa95b-1280.webp",
+        "srcSet": "/images/indah-wahyuni-7dfa95b-640.webp 640w, /images/indah-wahyuni-7dfa95b-1280.webp 1280w",
+        "width": 700,
+        "height": 700,
+        "alt": "Indah Wahyuni",
+        "originalUrl": "https://balispiritualjourney.com/wp-content/uploads/2024/12/INDAH-WAHYUNI.png"
+      }
+    },
+    {
+      "name": "Reza",
+      "role": "Graphic Designer",
+      "image": null
+    }
+  ],
+  "experiences": [
+    {
+      "title": "Sacred Temple Tours",
+      "text": "Immerse yourself in Bali's spiritual essence by visiting iconic temples like Tirta Empul and Uluwatu Temple. Participate in purification rituals that cleanse not only your body but also your soul, leaving you feeling renewed and uplifted."
+    },
+    {
+      "title": "Serene Nature Retreats",
+      "text": "Experience Bali's breathtaking landscapes, from the lush rice terraces of Tegalalang to the tranquil beaches of Nusa Dua. These serene settings provide the perfect environment for meditation, reflection, and reconnection with your inner self."
+    },
+    {
+      "title": "Ancient Rituals and Ceremonies",
+      "text": "Engage in timeless Balinese rituals like the Melukat Water Purification Ceremony or the meditative observance of Nyepi (Day of Silence). These ceremonies offer deep spiritual insights and opportunities for personal healing and growth."
+    },
+    {
+      "title": "Yoga and Meditation Sessions",
+      "text": "Join our tailored yoga and meditation retreats led by experienced instructors. Whether you're a beginner or seasoned practitioner, these sessions are designed to help you achieve inner peace, balance, and spiritual connection."
+    },
+    {
+      "title": "Traditional Healing Practices",
+      "text": "Discover the restorative power of Balinese massage, herbal remedies, and energy healing techniques. These traditional practices are tailored to restore harmony to your body, mind, and spirit."
+    },
+    {
+      "title": "Personalized Spiritual Journeys",
+      "text": "Our programs are thoughtfully designed to align with your unique spiritual needs. Whether you seek healing, clarity, or a deeper understanding of yourself, we ensure every experience resonates with your journey."
+    }
+  ]
+}
